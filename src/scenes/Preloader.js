@@ -16,15 +16,15 @@ export default class Preloader extends Phaser.Scene {
     this.load.image("tiles2", "tiles/dungeon_tiles_too.png");
     this.load.image("tiles4", "tiles/dungeon_tiles_quatro.png");
 
-    this.load.tilemapTiledJSON("dungeon-1", "./tiles/dungeon-1.json");
-    this.load.tilemapTiledJSON("boss-room-1", "./tiles/boss-room-1.json");
+    this.load.tilemapTiledJSON("dungeon-1", "tiles/dungeon-1.json");
+    this.load.tilemapTiledJSON("boss-room-1", "tiles/boss-room-1.json");
     this.load.tilemapTiledJSON(
       "dungeon-2",
-      "./tiles/dungeon-2.json"
+      "tiles/dungeon-2.json"
     );
-    this.load.tilemapTiledJSON("entry-room", "./tiles/entry-room.json");
-    this.load.tilemapTiledJSON("end-room", "./tiles/end-room.json");
-    this.load.tilemapTiledJSON("puzzle-1", "./tiles/large_maze.json");
+    this.load.tilemapTiledJSON("entry-room", "tiles/entry-room.json");
+    this.load.tilemapTiledJSON("end-room", "tiles/end-room.json");
+    this.load.tilemapTiledJSON("puzzle-1", "tiles/large_maze.json");
 
     this.load.image("uiHeartFull", "ui/heart.png");
     this.load.image("uiHeartEmpty", "ui/heart_background.png");
