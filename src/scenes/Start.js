@@ -40,6 +40,7 @@ export default class Start extends Phaser.Scene {
   create() {
     createPlayerAnims(this.anims);
     createEnemyAnims(this.anims);
+    createChestAnims(this.anims);
     this.scene.run("game-ui");
 
     this.bgMusicAudio = this.sound.add("bgMusic", { loop: true });
