@@ -1,20 +1,20 @@
 {
 	"type": "module",
-	"name": "phaser3-parcel-template",
+	"name": "phaser3-dungeon-crawler",
 	"version": "1.0.0",
-	"description": "A template project for Phaser 3 using Parceljs",
+	"description": "A project for Phaser 3 using Parceljs",
 	"scripts": {
 		"start": "parcel src/index.html -p 8000",
-		"build": "parcel build src/index.html --out-dir dist",
+		"build": "parcel build src/index.html --dist-dir dist",
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
-	"author": "supertommy",
+	"author": "LJMarquez",
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/ourcade/phaser3-parcel-template.git"
+		"url": "https://github.com/LJMarquez/phaser-capstone-node"
 	},
-	"homepage": "https://github.com/ourcade/phaser3-parcel-template",
+	"homepage": "https://github.com/LJMarquez/phaser-capstone-node",
 	"devDependencies": {
 		"@babel/core": "^7.10.5",
 		"@babel/plugin-proposal-class-properties": "^7.10.4",
@@ -23,8 +23,10 @@
 		"eslint": "^6.8.0",
 		"globals": "^15.0.0",
 		"minimist": ">=1.2.2",
+		"parcel": "^2.16.0",
 		"parcel-plugin-clean-easy": "^1.0.2",
-		"parcel-plugin-static-files-copy": "^2.4.3"
+		"parcel-plugin-static-files-copy": "^2.4.3",
+		"postcss": "^8.5.6"
 	},
 	"dependencies": {
 		"phaser": "^3.55.2"
